@@ -28,8 +28,12 @@ then
 
 	ynh_script_progression "Making sure dedicated system user exists..."
 
-	# Create a dedicated user (if not existing)
-	ynh_system_user_create --username=$app --home_dir="$install_dir"
+	# Resources were provisioned under the old app id, so create the new
+	# app user the same way the system_user resource would
+	if ! getent passwd "$app" >/dev/null
+	then
+		useradd --system --user-group "$app" --home-dir "$install_dir" --no-create-home
+	fi
 fi
 
 
