@@ -4,7 +4,7 @@ It shall NOT be edited by hand.
 -->
 
 <h1>
-  <img src="https://raw.githubusercontent.com/quartztester/seerr_ynh/main/logos/seerr.png" width="32px" alt="Logo of Seerr">
+  <img src="https://raw.githubusercontent.com/quartztester/seerr_ynh/master/logos/seerr.png" width="32px" alt="Logo of Seerr">
   Seerr, packaged for YunoHost
 </h1>
 
