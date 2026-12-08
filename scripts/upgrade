@@ -4,7 +4,8 @@
 # IMPORT GENERIC HELPERS
 #=================================================
 
-source ynh_handle_app_migration
+source _common.sh
+source app_migration.sh
 source /usr/share/yunohost/helpers
 
 #=================================================
@@ -15,7 +16,7 @@ ynh_script_progression "Stopping $app's systemd service..."
 ynh_systemctl --service="$app" --action="stop"
 
 #=================================================
-# MIGRATE FROM JELLYSEERR TO SEERR
+# MIGRATE FROM JELLYSEERR TO SEERR
 #=================================================
 ynh_app_migration_migrate --migration_id="jellyseerr" --migration_list="migration_list"
 
@@ -28,8 +29,12 @@ then
 
 	ynh_script_progression "Making sure dedicated system user exists..."
 
-	# Create a dedicated user (if not existing)
-	ynh_system_user_create --username=$app --home_dir="$install_dir"
+	# Resources were provisioned under the old app id, so create the new
+	# app user the same way the system_user resource would
+	if ! getent passwd "$app" >/dev/null
+	then
+		useradd --system --user-group "$app" --home-dir "$install_dir" --no-create-home
+	fi
 fi
 
 

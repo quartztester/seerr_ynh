@@ -4,17 +4,17 @@ It shall NOT be edited by hand.
 -->
 
 <h1>
-  <img src="https://raw.githubusercontent.com/YunoHost/apps/main/logos/seerr.png" width="32px" alt="Logo of Seerr">
+  <img src="https://raw.githubusercontent.com/quartztester/seerr_ynh/main/logos/seerr.png" width="32px" alt="Logo of Seerr">
   Seerr, packaged for YunoHost
 </h1>
 
 Media request management and discovery tool for Jellyfin, Radarr, and Sonarr
 
-[![Version: 3.5.1~ynh1](https://img.shields.io/badge/Version-3.5.1~ynh1-rgb(18,138,11)?style=for-the-badge)](https://ci-apps.yunohost.org/ci/apps/seerr/)
+![Version: 3.5.1~ynh1](https://img.shields.io/badge/Version-3.5.1~ynh1-rgb(18,138,11)?style=for-the-badge)
 
 <div align="center">
 <a href="https://apps.yunohost.org/app/seerr"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_more_info_on_the_appstore.svg"/></a>
-<a href="https://github.com/YunoHost-Apps/seerr_ynh/issues"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_report_an_issue.svg"/></a>
+<a href="https://github.com/quartztester/seerr_ynh/issues"><img height="100px" src="https://github.com/YunoHost/yunohost-artwork/raw/refs/heads/main/badges/neopossum-badges/badge_report_an_issue.svg"/></a>
 </div>
 
 
@@ -23,20 +23,9 @@ Media request management and discovery tool for Jellyfin, Radarr, and Sonarr
 
 ## 📦 Developer info
 
-[![Automatic tests level](https://apps.yunohost.org/badge/cilevel/seerr)](https://ci-apps.yunohost.org/ci/apps/seerr/)
-
 🛠️ Upstream Seerr repository: <https://github.com/seerr-team/seerr>
 
-Pull request are welcome and should target the [`testing` branch](https://github.com/YunoHost-Apps/seerr_ynh/tree/testing).
-
-The `testing` branch can be tested using:
-```
-# fresh install:
-sudo yunohost app install https://github.com/YunoHost-Apps/seerr_ynh/tree/testing
-
-# upgrade an existing install:
-sudo yunohost app upgrade seerr -u https://github.com/YunoHost-Apps/seerr_ynh/tree/testing
-```
+Pull requests are welcome.
 
 ### 📚 App packaging documentation
 
